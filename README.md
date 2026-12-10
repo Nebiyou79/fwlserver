@@ -20,3 +20,4 @@ This replacement intentionally uses the **existing production MySQL tables** (`a
 - An advisory lock serializes bookings for each date/time within this Node app. If PHP and Node both accept bookings simultaneously, enforce a suitable unique database constraint or stop PHP writes during cutover.
 - Node mail sends are asynchronous after booking confirmation. Errors are logged; production-grade guaranteed delivery requires an email outbox/queue.
 - No automatic reminders, virtual meeting links, or admin portal are claimed or included.
+# fwlserver
